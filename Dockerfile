@@ -1,7 +1,7 @@
-FROM node:21-alpine AS builder
+FROM node:24-alpine AS builder
 WORKDIR /app
 RUN corepack enable
-COPY package.json pnpm-lock.yaml .
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
 RUN pnpm install --frozen-lockfile
 COPY . .
 
@@ -29,7 +29,7 @@ ENV EMAIL_TO=$EMAIL_TO
 RUN npm run build
 RUN pnpm prune --prod
 
-FROM node:21-alpine
+FROM node:24-alpine
 WORKDIR /app
 COPY --from=builder /app/build build/
 COPY --from=builder /app/node_modules node_modules/

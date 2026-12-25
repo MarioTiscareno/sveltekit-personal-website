@@ -34,8 +34,10 @@
 			class="font-['Roboto_Mono'] font-medium leading-none tracking-tight text-slate-600 drop-shadow"
 		>
 			<span class="font-normal text-slate-500/15">2</span>&nbsp;&nbsp;&nbsp;&nbsp;"I am Mario"<span
-				class="text-indigo-500/50">,</span
+				class="text-indigo-500/50"
 			>
+				,
+			</span>
 		</p>
 		<p
 			class="font-['Roboto_Mono'] font-medium leading-none tracking-tight text-slate-500 drop-shadow"
@@ -47,22 +49,27 @@
 		>
 			<span class="font-normal text-slate-500/15">4</span>&nbsp;&nbsp;]<span
 				class="cursor active font-['Roboto_Mono'] text-slate-500/30"
-				id="cursor-1">&#x2590;</span
+				id="cursor-1"
 			>
+				&#x2590;
+			</span>
 		</p>
 		<p
 			class="mt-12 hidden max-w-[45rem] border-t border-slate-400/25 pt-8 text-sm leading-snug tracking-tight text-slate-600 md:text-base [@media(min-height:600px)]:block"
 		>
 			Hi! I'm a <strong>software engineer</strong> who enjoys building things for the web, solving
 			problems, and learning how stuff works. Thanks for stopping by and welcome to my page!<span
-				class="text-lg">🔥</span
+				class="text-lg"
 			>
+				🔥
+			</span>
 		</p>
 
 		<button
 			class="mt-16 flex items-center gap-1 rounded-full bg-slate-700 py-2 pl-6 pr-5 text-sm font-bold tracking-widest text-slate-300 shadow-lg shadow-slate-700/10 transition-all duration-500 ease-in-out hover:brightness-125"
 			onclick={() => modal.visible.set(true)}
-			>CONTACT ME
+		>
+			CONTACT ME
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
 				width="20"
@@ -73,8 +80,10 @@
 				stroke-width="3"
 				stroke-linecap="round"
 				stroke-linejoin="round"
-				class="lucide lucide-chevron-right"><path d="m9 18 6-6-6-6" /></svg
+				class="lucide lucide-chevron-right"
 			>
+				<path d="m9 18 6-6-6-6" />
+			</svg>
 		</button>
 	</div>
 	<div
@@ -91,8 +100,10 @@
 			stroke-width="2"
 			stroke-linecap="round"
 			stroke-linejoin="round"
-			class="lucide lucide-arrow-down"><path d="M12 5v14" /><path d="m19 12-7 7-7-7" /></svg
+			class="lucide lucide-arrow-down"
 		>
+			<path d="M12 5v14" /><path d="m19 12-7 7-7-7" />
+		</svg>
 	</div>
 </div>
 

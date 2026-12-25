@@ -3,12 +3,12 @@
 	import { onDestroy, setContext } from 'svelte';
 	import type { Snippet } from 'svelte';
 	import { writable } from 'svelte/store';
-	import ContactModal from '$lib/contact-modal.svelte';
+	import ContactModal from '#lib/contact-modal.svelte';
 	import { fade } from 'svelte/transition';
-	import { focus, preventDefault, self, trapFocus } from '$lib/util';
-	import { browser } from '$app/environment';
-	import GitHub from '$lib/icons/git-hub.svelte';
-	import LinkedIn from '$lib/icons/linked-in.svelte';
+	import { focus, preventDefault, self, trapFocus } from '#lib/util.ts';
+	import { browser } from '$app/env';
+	import GitHub from '#lib/icons/git-hub.svelte';
+	import LinkedIn from '#lib/icons/linked-in.svelte';
 
 	let { children }: { children: Snippet } = $props();
 
@@ -78,8 +78,8 @@
 >
 	<div class="relative mx-auto max-w-7xl px-4 md:px-6">
 		<a href="#top" class="mb-2 block text-base font-bold tracking-tight text-slate-400">
-			MARIO TISCAREÑO</a
-		>
+			MARIO TISCAREÑO
+		</a>
 		<ul
 			class="flex justify-between border-t border-slate-800 pt-16 text-sm text-slate-500 sm:gap-32"
 		>

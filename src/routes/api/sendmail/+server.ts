@@ -7,7 +7,7 @@ import {
 	SENDGRID_API_KEY,
 	SENDGRID_SENDER,
 	MAIL_PROVIDER
-} from '$env/static/private';
+} from '$app/env/private';
 import type { RequestEvent } from '@sveltejs/kit';
 
 sg.setApiKey(SENDGRID_API_KEY);
