@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Window from '$lib/window.svelte';
-	import { preventDefault } from '$lib/util';
+	import Window from '#lib/window.svelte';
+	import { preventDefault } from '#lib/util.ts';
 	import { fade } from 'svelte/transition';
 
 	let { close }: { close: () => void } = $props();
@@ -62,28 +62,28 @@
 					<h3 class="col-span-2 mb-2 text-3xl font-bold tracking-tight text-slate-300">
 						Let's Talk
 					</h3>
-					<label class="block font-medium text-slate-400"
-						>First Name
+					<label class="block font-medium text-slate-400">
+						First Name
 						<input
 							type="text"
 							bind:value={contactFirstName}
 							maxlength="32"
 							required
 							class="mt-1 w-full rounded-xl bg-slate-600 p-2 text-slate-300 focus-visible:outline-none focus-visible:brightness-125"
-						/></label
-					>
-					<label class="block font-medium text-slate-400"
-						>Last Name
+						/>
+					</label>
+					<label class="block font-medium text-slate-400">
+						Last Name
 						<input
 							type="text"
 							bind:value={contactLastName}
 							maxlength="32"
 							required
 							class="mt-1 w-full rounded-xl bg-slate-600 p-2 text-slate-300 focus-visible:outline-none focus-visible:brightness-125"
-						/></label
-					>
-					<label class="col-span-2 block font-medium text-slate-400"
-						>Email
+						/>
+					</label>
+					<label class="col-span-2 block font-medium text-slate-400">
+						Email
 						<input
 							type="text"
 							bind:value={contactEmail}
@@ -91,10 +91,10 @@
 							required
 							pattern="[^@\s]+@[^@\s]+\.[^@\s]+"
 							class="mt-1 w-full rounded-xl bg-slate-600 p-2 text-slate-300 focus-visible:outline-none focus-visible:brightness-125"
-						/></label
-					>
-					<label class="col-span-2 block font-medium text-slate-400"
-						>Message
+						/>
+					</label>
+					<label class="col-span-2 block font-medium text-slate-400">
+						Message
 						<textarea
 							bind:value={contactMessage}
 							maxlength="1000"
@@ -106,13 +106,17 @@
 						<button
 							type="submit"
 							class="mt-4 w-full rounded-full bg-[#fce4b8] p-2 font-bold tracking-widest text-slate-800 transition-all duration-500 ease-in-out hover:brightness-105"
-							onclick={preventDefault(handleContactSubmit)}>SEND</button
+							onclick={preventDefault(handleContactSubmit)}
 						>
+							SEND
+						</button>
 						<button
 							type="submit"
 							class="w-full rounded-full bg-slate-300 p-2 font-bold tracking-widest text-slate-700 transition-all duration-500 ease-in-out hover:brightness-105"
-							onclick={preventDefault(close)}>CANCEL</button
+							onclick={preventDefault(close)}
 						>
+							CANCEL
+						</button>
 					</div>
 				</form>
 			</Window>

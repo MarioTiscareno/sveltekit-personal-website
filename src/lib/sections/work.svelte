@@ -1,31 +1,31 @@
 <script lang="ts">
-	import AzureAiStudio from '$lib/icons/azure-ai-studio.svelte';
-	import AzureDevops from '$lib/icons/azure-devops.svelte';
-	import AzureFunctions from '$lib/icons/azure-functions.svelte';
-	import AzureSql from '$lib/icons/azure-sql.svelte';
-	import Azure from '$lib/icons/azure.svelte';
-	import Cosmos from '$lib/icons/cosmos.svelte';
-	import DotNet from '$lib/icons/dot-net.svelte';
-	import OpenAi from '$lib/icons/open-ai.svelte';
-	import Milestone from '$lib/milestone.svelte';
-	import Javascript from '$lib/icons/javascript.svelte';
-	import Typescript from '$lib/icons/typescript.svelte';
-	import React from '$lib/icons/react.svelte';
-	import Docker from '$lib/icons/docker.svelte';
-	import Redis from '$lib/icons/redis.svelte';
-	import Angular from '$lib/icons/angular.svelte';
-	import SqlServer from '$lib/icons/sql-server.svelte';
-	import Powershell from '$lib/icons/powershell.svelte';
-	import Jquery from '$lib/icons/jquery.svelte';
-	import C from '$lib/icons/c.svelte';
+	import AzureAiStudio from '#lib/icons/azure-ai-studio.svelte';
+	import AzureDevops from '#lib/icons/azure-devops.svelte';
+	import AzureFunctions from '#lib/icons/azure-functions.svelte';
+	import AzureSql from '#lib/icons/azure-sql.svelte';
+	import Azure from '#lib/icons/azure.svelte';
+	import Cosmos from '#lib/icons/cosmos.svelte';
+	import DotNet from '#lib/icons/dot-net.svelte';
+	import OpenAi from '#lib/icons/open-ai.svelte';
+	import Milestone from '#lib/milestone.svelte';
+	import Javascript from '#lib/icons/javascript.svelte';
+	import Typescript from '#lib/icons/typescript.svelte';
+	import React from '#lib/icons/react.svelte';
+	import Docker from '#lib/icons/docker.svelte';
+	import Redis from '#lib/icons/redis.svelte';
+	import Angular from '#lib/icons/angular.svelte';
+	import SqlServer from '#lib/icons/sql-server.svelte';
+	import Powershell from '#lib/icons/powershell.svelte';
+	import Jquery from '#lib/icons/jquery.svelte';
+	import C from '#lib/icons/c.svelte';
 	import { onMount } from 'svelte';
-	import { activateOnScroll } from '$lib/util';
-	import AwsS3 from '$lib/icons/aws-s3.svelte';
-	import AwsLambda from '$lib/icons/aws-lambda.svelte';
-	import Rabbitmq from '$lib/icons/rabbitmq.svelte';
-	import AwsDynamo from '$lib/icons/aws-dynamo.svelte';
-	import AwsCdk from '$lib/icons/aws-cdk.svelte';
-	import Python from '$lib/icons/python.svelte';
+	import { activateOnScroll } from '#lib/util.ts';
+	import AwsS3 from '#lib/icons/aws-s3.svelte';
+	import AwsLambda from '#lib/icons/aws-lambda.svelte';
+	import Rabbitmq from '#lib/icons/rabbitmq.svelte';
+	import AwsDynamo from '#lib/icons/aws-dynamo.svelte';
+	import AwsCdk from '#lib/icons/aws-cdk.svelte';
+	import Python from '#lib/icons/python.svelte';
 
 	const work = [
 		{

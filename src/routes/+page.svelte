@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import Hero from '$lib/sections/hero.svelte';
-	import About from '$lib/sections/about.svelte';
-	import Skills from '$lib/sections/skills.svelte';
-	import { activateOnScroll } from '$lib/util';
-	import Work from '$lib/sections/work.svelte';
-	import Education from '$lib/sections/education.svelte';
+	import Hero from '#lib/sections/hero.svelte';
+	import About from '#lib/sections/about.svelte';
+	import Skills from '#lib/sections/skills.svelte';
+	import { activateOnScroll } from '#lib/util.ts';
+	import Work from '#lib/sections/work.svelte';
+	import Education from '#lib/sections/education.svelte';
 
 	onMount(() => {
 		activateOnScroll('.cursor');

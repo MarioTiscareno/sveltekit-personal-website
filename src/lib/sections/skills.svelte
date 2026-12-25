@@ -1,6 +1,6 @@
 <script lang="ts">
-	import EditorLine from '$lib/editor-line.svelte';
-	import Window from '$lib/window.svelte';
+	import EditorLine from '#lib/editor-line.svelte';
+	import Window from '#lib/window.svelte';
 
 	const MAX_LINES = 19;
 
@@ -127,8 +127,8 @@
 					{/each}
 					{#each o.skills as s, _j}
 						<EditorLine />
-						<EditorLine
-							>{s.name}
+						<EditorLine>
+							{s.name}
 							{#if s.comment}
 								<span class="text-slate-400/80"># {s.comment}</span>
 							{/if}

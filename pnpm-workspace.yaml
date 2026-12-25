@@ -1,0 +1,2 @@
+# Only install versions published at least 15 days ago (in minutes), transitive ones included
+minimumReleaseAge: 21600
