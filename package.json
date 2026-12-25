@@ -34,6 +34,7 @@
 		"vite": "^5.4.0"
 	},
 	"type": "module",
+	"packageManager": "pnpm@10.32.1",
 	"dependencies": {
 		"@sendgrid/mail": "^8.1.6"
 	},
