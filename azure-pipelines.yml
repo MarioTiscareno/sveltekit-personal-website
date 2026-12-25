@@ -9,7 +9,7 @@ trigger:
 variables:
   dockerfilePath: '**/Dockerfile'
   tag: '$(Build.BuildId)'
-  ServiceConnection: '4133c3a3-f971-429c-a0c3-9758099f9545'
+  ServiceConnection: '2f7871e6-ec9e-449f-8c0e-db792db19a70'
 
 pool:
   vmImage: ubuntu-latest
